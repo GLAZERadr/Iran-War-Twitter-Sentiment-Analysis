@@ -1,0 +1,39 @@
+# Iran War Sentiment Analysis — Dependencies
+# Install: pip install -r requirements.txt
+
+# Scraping
+scweet
+curl-cffi
+selenium
+webdriver-manager
+twikit
+
+# Data & utils
+pandas
+numpy
+tqdm
+python-dotenv
+requests
+httpx
+rich
+
+# NLP — Preprocessing
+nltk
+sastrawi            # stemmer bahasa Indonesia
+
+# NLP — Labeling
+vaderSentiment
+deep-translator
+
+# NLP — Model
+transformers
+torch
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebooks
+jupyter
+ipywidgets
